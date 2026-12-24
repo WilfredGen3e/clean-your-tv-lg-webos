@@ -29,7 +29,7 @@ Niet aanraken tenzij nodig: `root-edition/`, `homebrew/`, `native/`, `android/`,
 
 ## 4. Functionele eisen
 1. **Home-scherm in Apple TV-stijl**
-   - Bovenaan een rij grote app-tegels: maximaal 6 tot 8 favorieten (bijv. Netflix, YouTube, NPO Start, Videoland, Disney+, Plex/Jellyfin).
+   - Bovenaan een rij grote app-tegels: maximaal 6 tot 8 favorieten (vast: Netflix, YouTube, NPO Start, Videoland, Disney+, Jellyfin).
    - Daaronder optioneel een "Top Shelf"-achtig vlak met een achtergrond of artwork van de geselecteerde app.
    - Focusanimatie: subtiele schaal (zo'n 1,08×) met schaduw/parallax-light. Geen zware blur.
 2. **Opschonen**
@@ -69,7 +69,7 @@ Niet aanraken tenzij nodig: `root-edition/`, `homebrew/`, `native/`, `android/`,
 | 6 | Tuning op de UR78, auto-renew van Developer Mode instellen, recovery nogmaals testen. Release taggen op de fork. | Stabiel dagelijks gebruik. |
 
 ## 8. Open vragen
-- Welke apps zijn de favorieten (definitieve lijst)?
+- ~~Welke apps zijn de favorieten?~~ Besloten: Netflix, YouTube, NPO Start, Videoland, Disney+, Jellyfin (6 tegels).
 - Staat Developer Mode op de UR78 + nieuwste firmware de Home-knopkoppeling toe zoals upstream beschrijft? Te checken in fase 1.
 - Auto-renew van Developer Mode: de ingebouwde `renewal-service` (draait alleen als de tv aan staat). Past dat bij het gebruik, waarbij de tv soms weken uit staat? Beslissen na de meetstap in fase 1. Verloopt de sessie sneller dan de langste stilstand, dan kan de launcher verdwijnen (Developer Mode-expiry kan sideloaded apps verwijderen) en moet je na een lange stilstand eerst EXTEND doen of opnieuw installeren met `cytv`.
 
